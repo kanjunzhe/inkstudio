@@ -2,6 +2,8 @@
 
 ![icon.png](src-tauri/icons/Square310x310Logo.png)
 
+![Static Badge](https://img.shields.io/badge/framework-tauri-green?style=for-the-badge&logo=tauri&logoColor=orange) ![Static Badge](https://img.shields.io/badge/ui%20flavor-material3-blue?style=for-the-badge&logo=material%20design)
+
 > 一款 Material 3 风格的论文与作文管理工具，支持多级分类、富文本编辑、格式转换、数据导出/导入以及跨平台桌面和移动端。
 >
 > A Material 3 style paper & essay management tool with multi-level categories, rich-text editing, format conversion, data import/export, and cross-platform support.
@@ -157,7 +159,21 @@ MIT
 
 ## 截图 / Screenshots
 
-（可在此处添加应用截图）
+### 电脑端界面展示（亮色）
+
+[![assets/image1.png](assets/image1.png)](assets/image1.png)
+
+### 电脑端界面展示（暗色）
+
+[![assets/image2.png](assets/image2.png)](assets/image2.png)
+
+### 手机端界面展示（亮色）
+
+[![assets/image3.png](assets/image3.png)](assets/image3.png)
+
+### 手机端界面展示（暗色）
+
+[![assets/image4.png](assets/image4.png)](assets/image4.png)
 
 ---
 
@@ -171,6 +187,7 @@ MIT
 - [x] 多语言
 - [x] 响应式布局
 - [x] 本地数据库
+- [ ] 移动端界面优化
 - [ ] 跨平台（Linux,MacOS,Android,iOS没编译）
 - [ ] 优化性能
 - [ ] 优化 UI/UX
